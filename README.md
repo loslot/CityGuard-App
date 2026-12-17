@@ -117,3 +117,4 @@ Set `CITYGUARD_ROOT=/some/folder` to keep `weights/`, `demo_videos/`, `zones/` a
 Open `notebooks/05_app.ipynb` in Colab, choose **Runtime → Change runtime type → T4 GPU**, run the cells,
 and open the printed `https://….trycloudflare.com` link. The link only works while the notebook is running.
 # CityGuard-App
+# CityGuard-App
